@@ -11,4 +11,4 @@ class DocumentForm(forms.Form):
 class DocumentForm(forms.ModelForm):
     class Meta:
         model = Document
-        fields = ['title', 'description', 'category', 'priority', 'file']
+        fields = ['title', 'description', 'category', 'file']
